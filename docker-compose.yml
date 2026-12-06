@@ -1,0 +1,9 @@
+services:
+  sqlpage:
+    image: lovasoa/sqlpage:v0.42.0
+    container_name: tnas-sqlpage-extra
+    restart: unless-stopped
+    ports:
+      - "35565:8080"
+    volumes:
+      - ./site:/var/www
